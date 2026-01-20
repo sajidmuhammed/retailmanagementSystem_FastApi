@@ -1,0 +1,2130 @@
+2026-01-20 16:31:52,562 - INFO - requests - GET /redoc duration=0.001s
+2026-01-20 16:31:55,002 - INFO - requests - GET /api/v1/openapi.json duration=0.077s
+2026-01-20 16:35:09,636 - INFO - requests - GET /docs duration=0.001s
+2026-01-20 16:35:09,707 - INFO - requests - GET /favicon.ico duration=0.000s
+2026-01-20 16:35:14,923 - INFO - requests - GET /docs duration=0.000s
+2026-01-20 16:35:32,634 - INFO - requests - GET /swagger duration=0.000s
+2026-01-20 16:35:37,750 - INFO - requests - GET /api/v1/openapi.json duration=0.000s
+2026-01-20 16:36:48,843 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 516, in _resolve_name
+    rval = d[token]
+           ~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\_collections.py", line 345, in __missing__
+    self[key] = val = self.creator(key)
+                      ~~~~~~~~~~~~^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 484, in _access_cls
+    return self.fallback[key]
+           ~~~~~~~~~~~~~^^^^^
+KeyError: 'Customer'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 15, in register
+    db_user = get_user_by_email(db, user.email)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 42, in get_user_by_email
+    return db.query(User).filter(User.email == email).first()
+           ~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2941, in query
+    return self._query_cls(entities, self, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 276, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 289, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 389, in expect
+    insp._post_inspect
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1338, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2733, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2410, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4227, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4268, in _do_configure_registries
+    mapper._post_configure_properties()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2427, in _post_configure_properties
+    prop.init()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\interfaces.py", line 595, in init
+    self.do_init()
+    ~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\relationships.py", line 1655, in do_init
+    self._setup_entity()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\relationships.py", line 1865, in _setup_entity
+    self._clsregistry_resolve_name(argument)(),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 520, in _resolve_name
+    self._raise_for_name(name, err)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 501, in _raise_for_name
+    raise exc.InvalidRequestError(
+    ...<5 lines>...
+    ) from err
+sqlalchemy.exc.InvalidRequestError: When initializing mapper Mapper[Sale(sales)], expression 'Customer' failed to locate a name ('Customer'). If this is a class name, consider adding this relationship() to the <class 'app.db.models.sale.Sale'> class after both dependent classes have been defined.
+2026-01-20 16:37:37,749 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 15, in register
+    db_user = get_user_by_email(db, user.email)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 42, in get_user_by_email
+    return db.query(User).filter(User.email == email).first()
+           ~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2941, in query
+    return self._query_cls(entities, self, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 276, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 289, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 389, in expect
+    insp._post_inspect
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1338, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2733, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2410, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4227, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4264, in _do_configure_registries
+    raise e
+sqlalchemy.exc.InvalidRequestError: One or more mappers failed to initialize - can't proceed with initialization of other mappers. Triggering mapper: 'Mapper[Sale(sales)]'. Original exception was: When initializing mapper Mapper[Sale(sales)], expression 'Customer' failed to locate a name ('Customer'). If this is a class name, consider adding this relationship() to the <class 'app.db.models.sale.Sale'> class after both dependent classes have been defined.
+2026-01-20 16:38:33,414 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 516, in _resolve_name
+    rval = d[token]
+           ~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\_collections.py", line 345, in __missing__
+    self[key] = val = self.creator(key)
+                      ~~~~~~~~~~~~^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 484, in _access_cls
+    return self.fallback[key]
+           ~~~~~~~~~~~~~^^^^^
+KeyError: 'Customer'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 15, in register
+    db_user = get_user_by_email(db, user.email)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 42, in get_user_by_email
+    return db.query(User).filter(User.email == email).first()
+           ~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2941, in query
+    return self._query_cls(entities, self, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 276, in __init__
+    self._set_entities(entities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\query.py", line 289, in _set_entities
+    coercions.expect(
+    ~~~~~~~~~~~~~~~~^
+        roles.ColumnsClauseRole,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        post_inspect=True,
+        ^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\coercions.py", line 389, in expect
+    insp._post_inspect
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 1338, in __get__
+    obj.__dict__[self.__name__] = result = self.fget(obj)
+                                           ~~~~~~~~~^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2733, in _post_inspect
+    self._check_configure()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2410, in _check_configure
+    _configure_registries({self.registry}, cascade=True)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4227, in _configure_registries
+    _do_configure_registries(registries, cascade)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 4268, in _do_configure_registries
+    mapper._post_configure_properties()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\mapper.py", line 2427, in _post_configure_properties
+    prop.init()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\interfaces.py", line 595, in init
+    self.do_init()
+    ~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\relationships.py", line 1655, in do_init
+    self._setup_entity()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\relationships.py", line 1865, in _setup_entity
+    self._clsregistry_resolve_name(argument)(),
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 520, in _resolve_name
+    self._raise_for_name(name, err)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\clsregistry.py", line 501, in _raise_for_name
+    raise exc.InvalidRequestError(
+    ...<5 lines>...
+    ) from err
+sqlalchemy.exc.InvalidRequestError: When initializing mapper Mapper[Sale(sales)], expression 'Customer' failed to locate a name ('Customer'). If this is a class name, consider adding this relationship() to the <class 'app.db.models.sale.Sale'> class after both dependent classes have been defined.
+2026-01-20 16:58:32,982 - INFO - requests - GET /swagger duration=0.002s
+2026-01-20 16:58:33,373 - INFO - requests - GET /api/v1/openapi.json duration=0.085s
+2026-01-20 16:59:19,785 - WARNING - passlib.handlers.bcrypt - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-20 16:59:19,822 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 19, in register
+    new_user = create_user(db, user.email, user.password, user.full_name)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 26, in create_user
+    hashed_password=hash_password(password),
+                    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\security.py", line 7, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-01-20 17:03:28,875 - WARNING - passlib.handlers.bcrypt - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-20 17:03:28,897 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 19, in register
+    new_user = create_user(db, user.email, user.password, user.full_name)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 26, in create_user
+    hashed_password=hash_password(password),
+                    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\security.py", line 7, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-01-20 17:08:35,195 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.ProgrammingError: can't adapt type 'coroutine'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 19, in register
+    new_user = create_user(db, user.email, user.password, user.full_name)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 33, in create_user
+    db.commit()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.ProgrammingError: (psycopg2.ProgrammingError) can't adapt type 'coroutine'
+[SQL: INSERT INTO users (email, hashed_password, full_name, role, is_active) VALUES (%(email)s, %(hashed_password)s, %(full_name)s, %(role)s, %(is_active)s) RETURNING users.id]
+[parameters: {'email': 'muhammedsajidms369@gmail.com', 'hashed_password': <coroutine object hash_password at 0x000002A7E2339240>, 'full_name': 'Muhammed Sajid', 'role': 'staff', 'is_active': True}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-01-20 17:20:32,510 - INFO - requests - GET /swagger duration=0.001s
+2026-01-20 17:20:33,012 - INFO - requests - GET /api/v1/openapi.json duration=0.143s
+2026-01-20 17:20:56,156 - ERROR - app.core.exception - HTTP 400 Error: Email already registered
+2026-01-20 17:20:56,158 - INFO - requests - POST /auth/register duration=0.012s
+2026-01-20 17:21:34,927 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 243, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 15, in register
+    db_user = await get_user_by_email(db, user.email)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 44, in get_user_by_email
+    return await db.query(User).filter(User.email == email).first()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: object NoneType can't be used in 'await' expression
+2026-01-20 17:22:04,202 - ERROR - app.core.exception - HTTP 400 Error: Email already registered
+2026-01-20 17:22:04,205 - INFO - requests - POST /auth/register duration=0.035s
+2026-01-20 17:22:38,459 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 377, in app
+    content = await serialize_response(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 215, in serialize_response
+    raise ResponseValidationError(
+    ...<3 lines>...
+    )
+fastapi.exceptions.ResponseValidationError: 1 validation error:
+  {'type': 'model_attributes_type', 'loc': ('response',), 'msg': 'Input should be a valid dictionary or object to extract fields from', 'input': <coroutine object create_user at 0x0000027E7ECE43A0>}
+
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 12, in register
+    POST /auth/register
+2026-01-20 17:26:14,778 - WARNING - passlib.handlers.bcrypt - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+              ^^^^^^^^^^^^^^^^^
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-01-20 17:26:14,807 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\auth.py", line 19, in register
+    new_user = create_user(db, user.email, user.password, user.full_name)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\user_repository.py", line 26, in create_user
+    hashed_password=hash_password(password),
+                    ~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\security.py", line 7, in hash_password
+    return pwd_context.hash(password)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\context.py", line 2258, in hash
+    return record.hash(secret, **kwds)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 779, in hash
+    self.checksum = self._calc_checksum(secret)
+                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 591, in _calc_checksum
+    self._stub_requires_backend()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2254, in _stub_requires_backend
+    cls.set_backend()
+    ~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2156, in set_backend
+    return owner.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2163, in set_backend
+    return cls.set_backend(name, dryrun=dryrun)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2188, in set_backend
+    cls._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2311, in _set_backend
+    super(SubclassBackendMixin, cls)._set_backend(name, dryrun)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 2224, in _set_backend
+    ok = loader(**kwds)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 626, in _load_backend_mixin
+    return mixin_cls._finalize_backend_mixin(name, dryrun)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 421, in _finalize_backend_mixin
+    if detect_wrap_bug(IDENT_2A):
+       ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 380, in detect_wrap_bug
+    if verify(secret, bug_hash):
+       ~~~~~~^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\utils\handlers.py", line 792, in verify
+    return consteq(self._calc_checksum(secret), chk)
+                   ~~~~~~~~~~~~~~~~~~~^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\passlib\handlers\bcrypt.py", line 655, in _calc_checksum
+    hash = _bcrypt.hashpw(secret, config)
+ValueError: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2026-01-20 17:32:20,368 - INFO - requests - POST /auth/register duration=1.117s
+2026-01-20 17:32:58,649 - ERROR - app.core.exception - HTTP 400 Error: Email already registered
+2026-01-20 17:32:58,650 - INFO - requests - POST /auth/register duration=0.008s
+2026-01-20 17:34:05,878 - ERROR - app.core.exception - HTTP 401 Error: Invalid credentials
+2026-01-20 17:34:05,879 - INFO - requests - POST /auth/login duration=0.768s
+2026-01-20 17:34:17,737 - INFO - requests - POST /auth/login duration=0.794s
+2026-01-20 17:34:40,883 - ERROR - app.core.exception - HTTP 401 Error: Not authenticated
+2026-01-20 17:34:40,898 - INFO - requests - GET /products/ duration=0.016s
+2026-01-20 17:34:43,880 - ERROR - app.core.exception - HTTP 401 Error: Not authenticated
+2026-01-20 17:34:43,882 - INFO - requests - GET /products/ duration=0.002s
+2026-01-20 17:35:17,295 - INFO - requests - POST /auth/login duration=0.004s
+2026-01-20 17:35:21,150 - INFO - requests - POST /auth/login duration=0.005s
+2026-01-20 17:35:52,592 - INFO - requests - POST /auth/login duration=0.728s
+2026-01-20 17:36:01,387 - ERROR - app.core.exception - HTTP 401 Error: Not authenticated
+2026-01-20 17:36:01,388 - INFO - requests - GET /products/ duration=0.001s
+2026-01-20 17:50:00,494 - INFO - requests - GET /swagger duration=0.001s
+2026-01-20 17:50:00,778 - INFO - requests - GET /api/v1/openapi.json duration=0.103s
+2026-01-20 17:50:55,714 - ERROR - app.core.exception - HTTP 401 Error: Invalid credentials
+2026-01-20 17:50:55,716 - INFO - requests - POST /auth/login duration=0.395s
+2026-01-20 17:51:17,016 - INFO - requests - POST /auth/login duration=0.009s
+2026-01-20 17:51:35,892 - INFO - requests - POST /auth/login duration=0.003s
+2026-01-20 17:52:06,616 - ERROR - app.core.exception - HTTP 401 Error: Invalid credentials
+2026-01-20 17:52:06,617 - INFO - requests - POST /auth/login duration=0.009s
+2026-01-20 17:52:25,752 - ERROR - app.core.exception - HTTP 401 Error: Invalid credentials
+2026-01-20 17:52:25,753 - INFO - requests - POST /auth/login duration=0.007s
+2026-01-20 17:53:12,181 - ERROR - app.core.exception - HTTP 401 Error: Invalid credentials
+2026-01-20 17:53:12,182 - INFO - requests - POST /auth/login duration=0.809s
+2026-01-20 17:53:55,441 - INFO - requests - POST /auth/register duration=0.761s
+2026-01-20 17:54:22,233 - INFO - requests - POST /auth/login duration=0.741s
+2026-01-20 17:54:43,521 - ERROR - app.core.exception - HTTP 401 Error: Not authenticated
+2026-01-20 17:54:43,522 - INFO - requests - GET /products/ duration=0.005s
+2026-01-20 17:54:49,422 - ERROR - app.core.exception - HTTP 401 Error: Not authenticated
+2026-01-20 17:54:49,423 - INFO - requests - GET /products/ duration=0.002s
+2026-01-20 17:55:14,215 - INFO - requests - POST /auth/login duration=0.763s
+2026-01-20 17:55:39,268 - INFO - requests - GET /products/ duration=0.034s
+2026-01-20 17:56:16,717 - ERROR - app.core.exception - HTTP 403 Error: Admin access required
+2026-01-20 17:56:16,718 - INFO - requests - POST /products/ duration=0.008s
+2026-01-20 17:56:50,022 - INFO - requests - POST /products/ duration=0.023s
+2026-01-20 17:57:33,140 - INFO - requests - GET /products/36 duration=0.015s
+2026-01-20 17:58:41,855 - INFO - requests - POST /inventory/add duration=0.087s
+2026-01-20 17:59:32,566 - INFO - requests - POST /inventory/reduce duration=0.034s
+2026-01-20 18:00:16,569 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1001, 51, null, 1, 23, 2026-01-20 18:00:16.560016+05:30).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\sales.py", line 13, in add_sale
+    result = create_sale(db, sale.product_id, sale.quantity)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\sale_repository.py", line 26, in create_sale
+    db.commit()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolation) null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1001, 51, null, 1, 23, 2026-01-20 18:00:16.560016+05:30).
+
+[SQL: INSERT INTO sales (product_id, customer_id, quantity, total_amount, created_at) VALUES (%(product_id)s, %(customer_id)s, %(quantity)s, %(total_amount)s, %(created_at)s) RETURNING sales.id]
+[parameters: {'product_id': 51, 'customer_id': None, 'quantity': 1, 'total_amount': 23.0, 'created_at': datetime.datetime(2026, 1, 20, 12, 30, 16, 560016, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-20 18:00:24,838 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1002, 51, null, 1, 23, 2026-01-20 18:00:24.833712+05:30).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\sales.py", line 13, in add_sale
+    result = create_sale(db, sale.product_id, sale.quantity)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\sale_repository.py", line 26, in create_sale
+    db.commit()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolation) null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1002, 51, null, 1, 23, 2026-01-20 18:00:24.833712+05:30).
+
+[SQL: INSERT INTO sales (product_id, customer_id, quantity, total_amount, created_at) VALUES (%(product_id)s, %(customer_id)s, %(quantity)s, %(total_amount)s, %(created_at)s) RETURNING sales.id]
+[parameters: {'product_id': 51, 'customer_id': None, 'quantity': 1, 'total_amount': 23.0, 'created_at': datetime.datetime(2026, 1, 20, 12, 30, 24, 833712, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-20 18:01:51,270 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1003, 51, null, 1, 23, 2026-01-20 18:01:51.264857+05:30).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\sales.py", line 13, in add_sale
+    result = create_sale(db, sale.product_id, sale.quantity)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\sale_repository.py", line 26, in create_sale
+    db.commit()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolation) null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1003, 51, null, 1, 23, 2026-01-20 18:01:51.264857+05:30).
+
+[SQL: INSERT INTO sales (product_id, customer_id, quantity, total_amount, created_at) VALUES (%(product_id)s, %(customer_id)s, %(quantity)s, %(total_amount)s, %(created_at)s) RETURNING sales.id]
+[parameters: {'product_id': 51, 'customer_id': None, 'quantity': 1, 'total_amount': 23.0, 'created_at': datetime.datetime(2026, 1, 20, 12, 31, 51, 264857, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-20 18:03:11,129 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1004, 51, null, 1, 23, 2026-01-20 18:03:11.123887+05:30).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\sales.py", line 13, in add_sale
+    result = create_sale(db, sale.product_id, sale.quantity)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\sale_repository.py", line 26, in create_sale
+    db.commit()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolation) null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1004, 51, null, 1, 23, 2026-01-20 18:03:11.123887+05:30).
+
+[SQL: INSERT INTO sales (product_id, customer_id, quantity, total_amount, created_at) VALUES (%(product_id)s, %(customer_id)s, %(quantity)s, %(total_amount)s, %(created_at)s) RETURNING sales.id]
+[parameters: {'product_id': 51, 'customer_id': None, 'quantity': 1, 'total_amount': 23.0, 'created_at': datetime.datetime(2026, 1, 20, 12, 33, 11, 123887, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-20 18:04:19,647 - ERROR - app.core.exception - Unhandled server error
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.errors.NotNullViolation: null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1005, 51, null, 1, 23, 2026-01-20 18:04:19.639681+05:30).
+
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 191, in __call__
+    with recv_stream, send_stream, collapse_excgroups():
+                                   ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Program Files\Python313\Lib\contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_utils.py", line 85, in collapse_excgroups
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 193, in __call__
+    response = await self.dispatch_func(request, call_next)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\core\middleware.py", line 10, in dispatch
+    response = await call_next(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 168, in call_next
+    raise app_exc from app_exc.__cause__ or app_exc.__context__
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\base.py", line 144, in coro
+    await self.app(scope, receive_or_disconnect, send_no_error)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\middleware\exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\middleware\asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 115, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 101, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 355, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\fastapi\routing.py", line 245, in run_endpoint_function
+    return await run_in_threadpool(dependant.call, **values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\starlette\concurrency.py", line 32, in run_in_threadpool
+    return await anyio.to_thread.run_sync(func)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\to_thread.py", line 63, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        func, args, abandon_on_cancel=abandon_on_cancel, limiter=limiter
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2502, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 986, in run
+    result = context.run(func, *args)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\api\v1\routers\sales.py", line 13, in add_sale
+    result = create_sale(db, sale.product_id, sale.quantity)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\app\db\repositories\sale_repository.py", line 26, in create_sale
+    db.commit()
+    ~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 2030, in commit
+    trans.commit(_to_root=True)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "<string>", line 2, in commit
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1311, in commit
+    self._prepare_impl()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<string>", line 2, in _prepare_impl
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\state_changes.py", line 137, in _go
+    ret_value = fn(self, *arg, **kw)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 1286, in _prepare_impl
+    self.session.flush()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4331, in flush
+    self._flush(objects)
+    ~~~~~~~~~~~^^^^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4466, in _flush
+    with util.safe_reraise():
+         ~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\util\langhelpers.py", line 224, in __exit__
+    raise exc_value.with_traceback(exc_tb)
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\session.py", line 4427, in _flush
+    flush_context.execute()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 466, in execute
+    rec.execute(self)
+    ~~~~~~~~~~~^^^^^^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\unitofwork.py", line 642, in execute
+    util.preloaded.orm_persistence.save_obj(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.mapper,
+        ^^^^^^^^^^^^
+        uow.states_for_mapper_hierarchy(self.mapper, False, False),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        uow,
+        ^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 93, in save_obj
+    _emit_insert_statements(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        base_mapper,
+        ^^^^^^^^^^^^
+    ...<3 lines>...
+        insert,
+        ^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\orm\persistence.py", line 1233, in _emit_insert_statements
+    result = connection.execute(
+        statement,
+        params,
+        execution_options=execution_options,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1419, in execute
+    return meth(
+        self,
+        distilled_parameters,
+        execution_options or NO_OPTIONS,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\sql\elements.py", line 527, in _execute_on_connection
+    return connection._execute_clauseelement(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        self, distilled_params, execution_options
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1641, in _execute_clauseelement
+    ret = self._execute_context(
+        dialect,
+    ...<8 lines>...
+        cache_hit=cache_hit,
+    )
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        dialect, context, statement, parameters
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        e, str_statement, effective_parameters, cursor, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 2363, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+    ~~~~~~~~~~~~~~~~~~~~~~~^
+        cursor, str_statement, effective_parameters, context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\Practices\retailManagementSystem\retailmanagementSystem_FastApi\venv\Lib\site-packages\sqlalchemy\engine\default.py", line 952, in do_execute
+    cursor.execute(statement, parameters)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+sqlalchemy.exc.IntegrityError: (psycopg2.errors.NotNullViolation) null value in column "customer_id" of relation "sales" violates not-null constraint
+DETAIL:  Failing row contains (1005, 51, null, 1, 23, 2026-01-20 18:04:19.639681+05:30).
+
+[SQL: INSERT INTO sales (product_id, customer_id, quantity, total_amount, created_at) VALUES (%(product_id)s, %(customer_id)s, %(quantity)s, %(total_amount)s, %(created_at)s) RETURNING sales.id]
+[parameters: {'product_id': 51, 'customer_id': None, 'quantity': 1, 'total_amount': 23.0, 'created_at': datetime.datetime(2026, 1, 20, 12, 34, 19, 639681, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/gkpj)
+2026-01-20 18:15:35,171 - INFO - requests - GET /swagger duration=0.001s
+2026-01-20 18:15:35,606 - INFO - requests - GET /api/v1/openapi.json duration=0.198s
+2026-01-20 18:16:41,024 - INFO - requests - POST /auth/login duration=1.841s
+2026-01-20 18:17:32,896 - INFO - requests - POST /sales/ duration=0.122s
+2026-01-20 18:18:23,477 - INFO - requests - GET /analytics/revenue-daily duration=0.069s
+2026-01-20 18:18:25,476 - INFO - requests - GET /analytics/revenue-daily duration=0.010s
+2026-01-20 18:18:38,525 - INFO - requests - GET /analytics/top-products duration=0.016s
+2026-01-20 18:18:39,860 - INFO - requests - GET /analytics/top-products duration=0.009s

@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
-from app.db import get_db
+from app.db.session import get_db
 from app.schemas.inventory import InventoryRead
 from app.db.repositories.inventory_repository import (
     create_or_update_inventory,

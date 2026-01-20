@@ -1,7 +1,7 @@
 from fastapi import Depends, HTTPException
 from fastapi.security import OAuth2PasswordBearer
 from sqlalchemy.orm import Session
-from app.db import get_db
+from app.db.session import get_db
 from app.db.repositories.user_repository import get_user_by_id
 from app.core.jwt import decode_access_token
 from app.core import constants

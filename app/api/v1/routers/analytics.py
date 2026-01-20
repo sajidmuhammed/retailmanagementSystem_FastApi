@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends
 from sqlalchemy.orm import Session
 from sqlalchemy import func
-from app.db import get_db
+from app.db.session import get_db
 from app.db.models.sale import Sale
 from app.core.dependencies import manager_required
 

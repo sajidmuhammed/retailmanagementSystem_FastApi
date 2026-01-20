@@ -1,7 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
 from typing import List
-from app.db import get_db
+from app.db.session import get_db
 from app.schemas.product import ProductCreate, ProductRead
 from app.db.repositories.product_repository import (
     create_product,

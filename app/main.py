@@ -18,7 +18,8 @@ app = FastAPI(
     },
     license_info={
         "name": "MIT",
-    }
+    },
+    swagger_ui_parameters={"syntaxHighlight.theme": "obsidian"}
 )
 
 # Setup logging first
